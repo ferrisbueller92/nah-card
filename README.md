@@ -2,7 +2,9 @@
 
 Dave Calder's in-person digital business card for Need a Hand Sunscreen (NAH).
 
-**Live:** https://ferrisbueller92.github.io/nah-card/
+**Live:**
+- v1 (static): https://ferrisbueller92.github.io/nah-card/
+- v2 (animated reveal): https://ferrisbueller92.github.io/nah-card/v2/
 
 ## What this is
 

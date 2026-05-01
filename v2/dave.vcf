@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Calder;Dave;;;
+FN:Dave Calder
+ORG:Need a Hand Sunscreen Pty Ltd (NAH)
+TITLE:Founder
+EMAIL;TYPE=WORK,INTERNET:hello@getnah.com.au
+TEL;TYPE=CELL,VOICE:+61422616829
+URL:https://getnah.com.au
+URL;TYPE=Instagram:https://www.instagram.com/nahsunscreen/
+NOTE:Australia's first automated sunscreen booth. SPF 50+ in 30 seconds.
+END:VCARD
